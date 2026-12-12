@@ -130,10 +130,10 @@ SongSnap/
 
 This project uses [ShazamAPI](https://github.com/dotX12/ShazamAPI), an **unofficial, third-party, reverse-engineered** library not affiliated with or endorsed by Shazam Entertainment Ltd. or Apple Inc.
 
-SongSnap is an independent open-source project for **personal, non-commercial use only**. All song metadata and recognition results are provided by third-party services.
+Third-party libraries have their own licenses. Access to the Shazam service and use of recognition results, song metadata, and album artwork are subject to the applicable providers’ terms and the rights of the respective owners.
 
 ---
 
 ## License
 
-MIT License — free to use, modify, and share.
+The original SongSnap source code is licensed under the [MIT License](LICENSE). You may use, modify, and redistribute it, including commercially. Include the copyright notice and MIT permission notice in all copies or substantial portions of the software.
